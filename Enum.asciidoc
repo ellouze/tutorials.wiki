@@ -1,0 +1,13 @@
+1) Wiki 
+ pour creer une instance d'un enum à partir d'un String
+
+Enum Person{
+ HOMME("MR")
+ private String libellee;
+
+Person(String libellee){
+this.libellee=libellee;
+}
+}
+
+Person person=Person.VakueOf("HOMME");
